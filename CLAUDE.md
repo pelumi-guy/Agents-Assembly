@@ -1,0 +1,1 @@
+Import and follow all instructions, constraints, and definitions located in AGENTS.md.
